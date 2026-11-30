@@ -65,15 +65,15 @@ export default function BrandPage() {
           <div className="mt-5 overflow-hidden rounded-3xl border border-slate-800">
             <div className="grid place-items-center bg-[#0B1016] px-6 py-16">
               <div className="flex items-end gap-3">
-                <Image src="/mark-white.svg" alt="DataRadius mark" width={56} height={56} />
+                <Image src="/favicon.svg" alt="DataRadius mark" width={56} height={56} />
                 <span className="font-fantasy text-5xl font-extrabold text-white">DataRadius</span>
               </div>
             </div>
             <div className="flex items-center justify-between gap-4 border-t border-slate-800 bg-slate-950 px-6 py-4">
               <p className="font-serif text-sm text-slate-400">Mark on Night</p>
               <a
-                href="/mark-white.svg"
-                download="dataradius-mark.svg"
+                href="/favicon.svg"
+                download="dataradius-favicon.svg"
                 className="inline-flex items-center gap-2 rounded-full border border-slate-700 px-4 py-2 text-sm text-slate-300 transition-colors hover:border-blue-800 hover:text-white"
               >
                 <Download className="size-4" /> SVG
@@ -96,7 +96,7 @@ export default function BrandPage() {
               <div key={v.label} className="overflow-hidden rounded-xl border border-slate-800">
                 <div className="grid h-24 place-items-center" style={{ backgroundColor: v.bg }}>
                   <Image
-                    src={v.dark ? "/mark-white.svg" : "/mark.svg"}
+                    src={v.dark ? "/favicon.svg" : "/favicon.svg"}
                     alt={`DataRadius mark ${v.label}`}
                     width={36}
                     height={36}
@@ -105,7 +105,7 @@ export default function BrandPage() {
                 <div className="flex items-center justify-between border-t border-slate-800 bg-slate-950 px-3 py-2.5">
                   <p className="font-serif text-xs text-slate-400">{v.label}</p>
                   <a
-                    href={v.dark ? "/mark-white.svg" : "/mark.svg"}
+                    href={v.dark ? "/favicon.svg" : "/favicon.svg"}
                     download={`dataradius-mark-${v.label.replace(/\s+/g, "-").toLowerCase()}.svg`}
                     className="inline-flex items-center gap-1.5 font-mono text-[11px] text-slate-400 transition-colors hover:text-white"
                   >

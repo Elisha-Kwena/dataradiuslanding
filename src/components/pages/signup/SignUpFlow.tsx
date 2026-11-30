@@ -6,7 +6,7 @@ import { useEffect, useState } from "react";
 import { Check } from "lucide-react";
 
 import Logo from "@/components/common/Logo";
-import markWhite from "../../../../public/mark-white.svg";
+import markWhite from "../../../../public/favicon.svg";
 import {
   BRAND,
   emptySignup,
